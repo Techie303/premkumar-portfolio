@@ -1,4 +1,5 @@
 import expenseTrackerPreview from '../assets/expense-tracker-preview.png';
+import weatherForecastPreview from '../assets/weather-forecast-preview.png';
 
 /**
  * Verified portfolio projects sourced from the live deployment,
@@ -38,6 +39,41 @@ export const projects = [
     ],
     liveUrl: 'https://expense-tracker-frontend-six-chi.vercel.app',
     repoUrl: 'https://github.com/Techie303/expense-tracker',
+  },
+  {
+    id: 'weather-forecast-app',
+    title: 'Weather Forecast App',
+    subtitle: 'Full-Stack Weather Dashboard & Flask REST API',
+    featured: true,
+    status: 'Live',
+    image: weatherForecastPreview,
+    imageAlt:
+      'Weather Forecast App dashboard showing Pune live weather conditions, temperature, humidity, wind speed, visibility, saved status, and hourly forecast strip.',
+    summary:
+      'A responsive full-stack weather dashboard powered by a modular Python Flask REST API, SQLite persistence, and live Open-Meteo geocoding and forecast services.',
+    problem:
+      'Checking weather across multiple cities often relies on cluttered sites or direct client-side API calls without validation. This application routes requests through a secure Flask backend with input validation, timeouts, clean error states, and saved favourite locations.',
+    technologies: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'Python',
+      'Flask',
+      'SQLite',
+      'REST APIs',
+      'Open-Meteo API',
+      'Vercel',
+    ],
+    features: [
+      'Live city search with debounced autocomplete suggestions and full keyboard combobox navigation',
+      'Current weather dashboard with dynamic day/night inline SVG icons, feels like, humidity, wind direction, visibility, and pressure',
+      'Scrollable 24-hour outlook and interactive 5-day forecast with gradient temperature range bars and selectable daily summaries',
+      'Celsius and Fahrenheit conversion across temperature, wind speed, and visibility with localStorage persistence',
+      'SQLite-backed favourite cities (duplicate prevention) and recent search history with relative timestamps',
+      'Security headers (CSP, nosniff, frame denial), parameterised SQL queries, and 21 automated Python unittest checks',
+    ],
+    liveUrl: 'https://weather-forecast-app-delta-sepia.vercel.app',
+    repoUrl: 'https://github.com/Techie303/weather-forecast-app',
   },
   {
     id: 'job-application-tracker',

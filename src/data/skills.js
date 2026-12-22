@@ -1,6 +1,6 @@
 /**
  * Verified technical skills sourced from Premkumar Gaikwad's resume
- * and verified codebase (LedgerLeaf Expense Tracker).
+ * and verified codebases (LedgerLeaf Expense Tracker, Weather Forecast App).
  */
 export const skillCategories = [
   {
@@ -19,13 +19,13 @@ export const skillCategories = [
     id: 'backend-development',
     title: 'Backend Development',
     description: 'Server-side runtimes, frameworks, and API tooling.',
-    items: ['REST APIs', 'Node.js', 'Express'],
+    items: ['REST APIs', 'Flask', 'Node.js', 'Express'],
   },
   {
     id: 'databases',
     title: 'Databases',
     description: 'Data storage, querying, and schema modeling.',
-    items: ['SQL', 'MongoDB', 'Mongoose'],
+    items: ['SQL', 'SQLite', 'MongoDB', 'Mongoose'],
   },
   {
     id: 'tools-and-technologies',

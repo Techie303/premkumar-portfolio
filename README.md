@@ -5,7 +5,9 @@ Minimal, modern light-theme personal portfolio website built with React, Vite, J
 ## Live Preview
 
 - **Live Portfolio (Vercel):** https://premkumar-portfolio-azure.vercel.app
-- **Featured Project (Expense Tracker):** https://expense-tracker-frontend-six-chi.vercel.app ([Source](https://github.com/Techie303/expense-tracker))
+- **Featured Projects:**
+  - **Expense Tracker** (`LedgerLeaf`): https://expense-tracker-frontend-six-chi.vercel.app ([Source](https://github.com/Techie303/expense-tracker))
+  - **Weather Forecast App**: https://weather-forecast-app-delta-sepia.vercel.app ([Source](https://github.com/Techie303/weather-forecast-app))
 - **Resume (PDF):** https://premkumar-portfolio-azure.vercel.app/Premkumar_Gaikwad_Resume.pdf
 
 ## Sections
@@ -14,7 +16,7 @@ Minimal, modern light-theme personal portfolio website built with React, Vite, J
 2. **Hero** — Introduction, `View Projects` and `Get In Touch` CTAs, plus GitHub, LinkedIn, and Resume PDF links.
 3. **About** — B.Tech CS & IT background, practical development focus, internship objective, verified profile card, and `Download Resume (PDF)` button.
 4. **Skills** — Five categorized cards (`Programming Languages`, `Frontend Development`, `Backend Development`, `Databases`, `Tools and Technologies`).
-5. **Projects** — Featured **Expense Tracker** (`LedgerLeaf`) with live screenshot, problem solved, verified features/stack, `Live Demo`, and `GitHub` links, plus **Job Application Tracker** (`In Development`).
+5. **Projects** — Featured **Expense Tracker** (`LedgerLeaf`) and **Weather Forecast App** with live screenshots, problem solved, verified features/stack, `Live Demo`, and `GitHub` links, plus **Job Application Tracker** (`In Development`).
 6. **Education** — Ajeenkya D. Y. Patil University (`B.Tech — Computer Science & IT`, `2025 – 2029`).
 7. **Contact** — Email, phone, location (`Pune, Maharashtra, India`), `Send Email`, `Download Resume`, `GitHub`, and `LinkedIn` actions.
 8. **Footer** — Name, designation, navigation links, social links, and copyright year.
